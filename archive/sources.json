@@ -1,0 +1,74 @@
+[
+  {
+    "url": "https://api.worldbank.org/v2/country/all/indicator/NE.TRD.GNFS.ZS?format=json&per_page=20000&date=1960:2100",
+    "file": "wdi-NE.TRD.GNFS.ZS.json",
+    "retrieved": "2026-12-05",
+    "bytes": 328877,
+    "sha256": "ec9312b70e42490afde5101704f4f6e32ff3b5fe52a91492bb34844b97a9d017",
+    "note": "10999 non-null values; WDI last updated 2026-11-11"
+  },
+  {
+    "url": "https://api.worldbank.org/v2/country/all/indicator/NE.EXP.GNFS.ZS?format=json&per_page=20000&date=1960:2100",
+    "file": "wdi-NE.EXP.GNFS.ZS.json",
+    "retrieved": "2026-12-05",
+    "bytes": 335261,
+    "sha256": "277a0edc2575efe10690b1ca724967a6b6ea484a6a1ba0ff3efd57df278e8a44",
+    "note": "11207 non-null values; WDI last updated 2026-11-11"
+  },
+  {
+    "url": "https://api.worldbank.org/v2/country/all/indicator/NE.IMP.GNFS.ZS?format=json&per_page=20000&date=1960:2100",
+    "file": "wdi-NE.IMP.GNFS.ZS.json",
+    "retrieved": "2026-12-05",
+    "bytes": 336930,
+    "sha256": "7a072285938e027346cf163758bd7c625e2bdb0dc0189fbd16213cca19e3eb3f",
+    "note": "11259 non-null values; WDI last updated 2026-11-11"
+  },
+  {
+    "url": "https://api.worldbank.org/v2/country/all/indicator/BX.TRF.PWKR.DT.GD.ZS?format=json&per_page=20000&date=1960:2100",
+    "file": "wdi-BX.TRF.PWKR.DT.GD.ZS.json",
+    "retrieved": "2026-12-05",
+    "bytes": 276041,
+    "sha256": "de2a1c736131d2c65958494bb758f791f98a6ef368cf50239c3b7df62eb26ba5",
+    "note": "9035 non-null values; WDI last updated 2026-11-11"
+  },
+  {
+    "url": "https://api.worldbank.org/v2/country/all/indicator/BX.TRF.PWKR.CD.DT?format=json&per_page=20000&date=1960:2100",
+    "file": "wdi-BX.TRF.PWKR.CD.DT.json",
+    "retrieved": "2026-12-05",
+    "bytes": 265428,
+    "sha256": "ab26cfaa98700e45455fdf5939fa1fe93be1cd4a59a8a9c04b23350e304f73fc",
+    "note": "9600 non-null values; WDI last updated 2026-11-11"
+  },
+  {
+    "url": "https://api.worldbank.org/v2/country/all/indicator/BM.TRF.PWKR.CD.DT?format=json&per_page=20000&date=1960:2100",
+    "file": "wdi-BM.TRF.PWKR.CD.DT.json",
+    "retrieved": "2026-12-05",
+    "bytes": 264913,
+    "sha256": "052ed459c6aa68b67ac9c03afa626f384f1f7fb9aae8044424252ad1529357a6",
+    "note": "9547 non-null values; WDI last updated 2026-11-11"
+  },
+  {
+    "url": "https://api.worldbank.org/v2/country?format=json&per_page=500",
+    "file": "wdi-countries.json",
+    "retrieved": "2026-12-05",
+    "bytes": 40206,
+    "sha256": "fa8e68acea6d1e9721ea3bf965b89271a5fbf2188945eee61d35b8435792a9ce",
+    "note": "296 economies and aggregates"
+  },
+  {
+    "url": "https://datacatalog.worldbank.org/public-licenses",
+    "file": "worldbank-public-licenses.html",
+    "retrieved": "2026-12-05",
+    "bytes": 16448,
+    "sha256": "b8a7d187e2c1fcdbf864ae05d806e06565dce761a9372aabd8a175228f9cdc12",
+    "note": "script blocks emptied"
+  },
+  {
+    "url": "https://datacatalog.worldbank.org/search/dataset/0037712/world-development-indicators",
+    "file": "worldbank-wdi-catalog.html",
+    "retrieved": "2026-12-05",
+    "bytes": 48307,
+    "sha256": "1bc13ab03844bf750759e0a7a9e9522b37cd5e327dc89d11afea672056c6c94f",
+    "note": "script blocks emptied"
+  }
+]
