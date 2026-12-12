@@ -1,7 +1,7 @@
 {
   "name": "trade-and-remittances",
   "title": "Trade and Remittances by Country",
-  "description": "Trade and remittances as a share of GDP for about 210 countries and World Bank groups since 1960. World trade is 57% of GDP, more than double 1970, and in 14 countries remittances top 20% of GDP.",
+  "description": "World trade is worth 57% of world GDP, more than double the 26% of 1970, and migrants send about $870 billion a year back home. Trade and remittances for about 210 countries and World Bank groups since 1960, from the World Bank.",
   "status": "monitored",
   "version": "2026.12.0",
   "keywords": [
@@ -255,7 +255,7 @@
   "views": [
     {
       "name": "world-trade",
-      "title": "World trade as a share of world GDP since 1970",
+      "title": "World trade has more than doubled as a share of the economy since 1970, but stalled after 2008",
       "description": "Exports plus imports of goods and services as a share of world GDP. It rose from 26% in 1970 to 60% in 2008, dropped to 52% in 2009 after the financial crisis, peaked at 62% in 2022 and was 57% in 2024. The 2025 figure is provisional and left out.",
       "resourceName": "world",
       "specType": "plot",
@@ -274,18 +274,6 @@
           "label": "Trade (% of GDP)"
         },
         "marks": [
-          {
-            "type": "ruleX",
-            "staticData": [
-              {
-                "year": 2009
-              }
-            ],
-            "x": "year",
-            "stroke": "#8b929d",
-            "strokeDasharray": "4,4",
-            "tip": false
-          },
           {
             "type": "areaY",
             "x": "year",
@@ -369,7 +357,7 @@
             "x": "year",
             "y": "v",
             "text": "label",
-            "dy": -26,
+            "dy": 20,
             "dx": 0,
             "textAnchor": "end"
           }
@@ -378,7 +366,7 @@
     },
     {
       "name": "remittance-dependence",
-      "title": "Countries most dependent on remittances, 2023",
+      "title": "In 14 countries, money sent home by migrants is more than a fifth of GDP",
       "description": "Personal remittances received as a share of GDP in 2023, for the 14 countries above 20%. Tonga leads at 43%, then Tajikistan (38%), Lebanon (33%) and Nepal (26%). In dollars India is far ahead at $120 billion, but that is only 3% of its GDP.",
       "resourceName": "by-country-and-year",
       "specType": "plot",
@@ -390,7 +378,7 @@
           "label": "Remittances received (% of GDP)"
         },
         "y": {
-          "label": null
+          "label": "Country"
         },
         "marks": [
           {
@@ -419,7 +407,7 @@
     },
     {
       "name": "world-remittances",
-      "title": "Money sent home by migrants worldwide since 1990",
+      "title": "Money sent home by migrants has grown nearly thirteenfold since 1990, to $870 billion",
       "description": "Personal remittances received by countries, in billions of US dollars. They rose from $68 billion in 1990 to $122 billion in 2000, $414 billion in 2010 and $870 billion in 2024, now 0.8% of world GDP. Reported outflows are lower, at $625 billion.",
       "resourceName": "world",
       "specType": "plot",
