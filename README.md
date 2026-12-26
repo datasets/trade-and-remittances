@@ -51,4 +51,4 @@ Cite as: World Bank, World Development Indicators (NE.TRD.GNFS.ZS, NE.EXP.GNFS.Z
 
 ## Upkeep
 
-Living, updated annually. A monthly GitHub Action (`.github/workflows/update.yml`) re-fetches the six indicators and rebuilds the CSVs; when the data changed it pushes a review branch and opens an issue rather than committing to `main`, because this README and the chart labels quote dated figures. `scripts/fetch.mjs` and `scripts/build.mjs` rebuild everything from the source; `scripts/recompute.mjs` prints every number quoted here.
+Living, updated annually. A monthly GitHub Action (`.github/workflows/update.yml`) re-fetches the six indicators and rebuilds the CSVs; when the data changed it commits the rebuilt files to `main` and opens an issue asking for the dated figures quoted in this README and the chart labels to be updated and checked. `scripts/fetch.mjs` and `scripts/build.mjs` rebuild everything from the source; `scripts/recompute.mjs` prints every number quoted here.
